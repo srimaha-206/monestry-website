@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Heritage - Indian Monasteries</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="menu-bar" class="fas fa-bars"></div>
+
+        <a href="index.html" class="logo"><span>I</span>ndian <span>M</span>onasteries</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">Heritage</a>
+            <a href="monasteries.html">Monasteries</a>
+            <a href="map.html">Map </a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-user" id="login-btn"></i>
+        </div>
+
+        <form action="" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="search here...">
+            <label for="search-bar" class="fas fa-search"></label>
+        </form>
+    </header>
+
+    <main>
+        <section class="heritage page-spacer">
+            <h1 class="heading"><span>O</span>ur <span>H</span>eritage</h1>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>A Legacy of Silence and Wisdom</h3>
+                    <p>
+                        For over two thousand years, the monasteries of India have served as beacons of peace, standing
+                        tall amidst the high peaks of the Himalayas and the quiet valleys of the south. Our project
+                        isn't just about booking a room; it's about preserving a way of life.
+                    </p>
+                    <p>
+                        When you step into these sacred spaces, you aren't a tourist—you are a seeker. You are invited
+                        to participate in age-old traditions, from morning chants to communal service.
+                    </p>
+                </div>
+                <img src="assets/images/home-bg.png" alt="Heritage Image">
+            </div>
+
+            <div class="pillars-container"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr)); gap: 2rem; margin-top: 4rem;">
+                <div class="pillar-box"
+                    style="background: #fff; padding: 3rem; border-radius: 1rem; box-shadow: var(--shadow); text-align: center;">
+                    <i class="fas fa-om" style="font-size: 4rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Mindfulness</h3>
+                    <p style="font-size: 1.4rem; color: #666;">Experience the power of silence and daily meditation
+                        sessions led by resident monks.</p>
+                </div>
+                <div class="pillar-box"
+                    style="background: #fff; padding: 3rem; border-radius: 1rem; box-shadow: var(--shadow); text-align: center;">
+                    <i class="fas fa-leaf" style="font-size: 4rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Simplicity</h3>
+                    <p style="font-size: 1.4rem; color: #666;">Reconnect with yourself by letting go of modern
+                        distractions and embracing a minimalist lifestyle.</p>
+                </div>
+                <div class="pillar-box"
+                    style="background: #fff; padding: 3rem; border-radius: 1rem; box-shadow: var(--shadow); text-align: center;">
+                    <i class="fas fa-hands-helping"
+                        style="font-size: 4rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Service</h3>
+                    <p style="font-size: 1.4rem; color: #666;">Contribute to the upkeep of the monastery and participate
+                        in communal activities like kitchen service.</p>
+                </div>
+            </div>
+
+            <div class="philosophy-section"
+                style="margin-top: 6rem; background: var(--secondary); color: #fff; padding: 5rem; border-radius: 2rem; text-align: center;">
+                <h2 style="font-size: 3rem; margin-bottom: 2rem; font-family: 'Cinzel', serif;">The Philosophy of Stay
+                </h2>
+                <p style="font-size: 1.8rem; max-width: 80rem; margin: 0 auto; line-height: 1.6;">
+                    "In the silence of the mountains, you will find the voice of your soul." We provide the bridge, but
+                    the journey is yours. Our mission is to promote sustainable spiritual tourism that respects the
+                    sanctity of these institutions.
+                </p>
+                <a href="monasteries.html" class="btn"
+                    style="margin-top: 3rem; background: #fff; color: var(--secondary);">Find Your Sanctuary</a>
+            </div>
+
+        </section>
+    </main>
+
+    <div class="login-form-container">
+
+        <i class="fas fa-times" id="form-close"></i>
+
+        <div class="form-wrapper-3d">
+            <div class="card-3d">
+                <div class="face front">
+                    <form action="/login" method="POST" id="login-form">
+                        <h3>Welcome Back</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Enter your password" required>
+                        <input type="submit" value="Login Now" class="btn">
+                        <div class="flex-options">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                            <a href="#">Forgot password?</a>
+                        </div>
+                        <p>Don't have an account? <a href="#" id="register-link">Register Now</a></p>
+                    </form>
+                </div>
+                <div class="face back">
+                    <form action="/register" method="POST" id="register-form">
+                        <h3>Join Us</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Create a password" required>
+                        <input type="submit" value="Register Now" class="btn">
+                        <p>Already have an account? <a href="#" id="login-link">Login Now</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>Connecting spiritual seekers with the ancient peace and heritage of Indian monasteries. Discover your
+                    inner sanctuary with us.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <div class="links">
+                    <a href="index.html"><i class="fas fa-arrow-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-arrow-right"></i> Heritage</a>
+                    <a href="monasteries.html"><i class="fas fa-arrow-right"></i> Monasteries</a>
+                    <a href="contact.html"><i class="fas fa-arrow-right"></i> Contact</a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +91 98427 73451</p>
+                    <p><i class="fas fa-envelope"></i> xyz@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dharmasala, HP, India</p>
+                </div>
+            </div>
+        </div>
+        <div class="credit"> &copy; 2026 <span>Indian Monasteries Project</span> | all rights reserved </div>
+    </footer>
+
+    <!-- Link JavaScript -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

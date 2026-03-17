@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Confirmed!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo"><span>I</span>ndian <span>M</span>onasteries</a>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">Heritage</a>
+            <a href="monasteries.html">Monasteries</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-heading" style="text-align: center; padding-top: 10rem;">
+            <h1><span>B</span>ooking <span>C</span>onfirmed!</h1>
+            <p>Thank you for your booking. A confirmation has been saved to your account.</p>
+
+            <div class="booking-receipt" id="booking-details">
+                <!-- Booking details will be inserted here by JavaScript -->
+                <p>Loading booking details...</p>
+            </div>
+
+            <a href="monasteries.html" class="btn" style="margin-top: 2rem;">Book Another Stay</a>
+        </section>
+    </main>
+    <div class="login-form-container">
+
+        <i class="fas fa-times" id="form-close"></i>
+
+        <div class="form-wrapper-3d">
+            <div class="card-3d">
+                <div class="face front">
+                    <form action="/login" method="POST" id="login-form">
+                        <h3>Welcome Back</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Enter your password" required>
+                        <input type="submit" value="Login Now" class="btn">
+                        <div class="flex-options">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                            <a href="#">Forgot password?</a>
+                        </div>
+                        <p>Don't have an account? <a href="#" id="register-link">Register Now</a></p>
+                    </form>
+                </div>
+                <div class="face back">
+                    <form action="/register" method="POST" id="register-form">
+                        <h3>Join Us</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Create a password" required>
+                        <input type="submit" value="Register Now" class="btn">
+                        <p>Already have an account? <a href="#" id="login-link">Login Now</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>Connecting spiritual seekers with the ancient peace and heritage of Indian monasteries. Discover your
+                    inner sanctuary with us.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <div class="links">
+                    <a href="index.html"><i class="fas fa-arrow-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-arrow-right"></i> Heritage</a>
+                    <a href="monasteries.html"><i class="fas fa-arrow-right"></i> Monasteries</a>
+                    <a href="contact.html"><i class="fas fa-arrow-right"></i> Contact</a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +91 98427 73451</p>
+                    <p><i class="fas fa-envelope"></i> xyz@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dharmasala, HP, India</p>
+                </div>
+            </div>
+        </div>
+        <div class="credit"> &copy; 2026 <span>Indian Monasteries Project</span> | all rights reserved </div>
+    </footer>
+    <!-- Link JavaScript -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const bookingId = urlParams.get('id');
+
+            if (bookingId) {
+                try {
+                    const response = await fetch('/api/bookings/' + bookingId);
+                    const booking = await response.json();
+
+                    if (response.ok) {
+                        const container = document.getElementById('booking-details');
+                        container.innerHTML = `
+                            <h3>Booking Reference: #${booking.id}</h3>
+                            <p><strong>Destination:</strong> ${booking.monastery_name}</p>
+                            <p><strong>Date:</strong> ${booking.date}</p>
+                            <p><strong>Status:</strong> <span style="color: green;">${booking.status}</span></p>
+                            <p><em>Check your 'bookings.csv' file for a record of this transaction.</em></p>
+                        `;
+                    } else {
+                        document.getElementById('booking-details').innerHTML = '<p>Booking not found.</p>';
+                    }
+                } catch (error) {
+                    document.getElementById('booking-details').innerHTML = '<p>Error loading booking details.</p>';
+                }
+            } else {
+                document.getElementById('booking-details').innerHTML = '<p>No booking ID found.</p>';
+            }
+        });
+    </script>
+</body>
+
+</html>

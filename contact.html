@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Indian Monasteries</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="menu-bar" class="fas fa-bars"></div>
+
+        <a href="index.html" class="logo"><span>I</span>ndian <span>M</span>onasteries</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">Heritage</a>
+            <a href="monasteries.html">Monasteries</a>
+            <a href="map.html">Map </a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-user" id="login-btn"></i>
+        </div>
+
+        <form action="" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="search here...">
+            <label for="search-bar" class="fas fa-search"></label>
+        </form>
+    </header>
+
+    <main>
+        <section class="contact page-spacer" id="contact">
+            <h1 class="heading">
+                <span>c</span>ontact
+                <span>u</span>s
+            </h1>
+
+            <div class="row">
+
+                <div class="info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions about your spiritual journey or monastery stays? Our team is here to help you find
+                        the perfect sanctuary.</p>
+                    <div class="icons-container">
+                        <div class="icon-box">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+91 98427 73451</p>
+                            </div>
+                        </div>
+                        <div class="icon-box">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>xyz@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="icon-box">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>Main Road, Dharmasala, HP, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="">
+                    <div class="inputBox">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="inputBox">
+                        <input type="number" placeholder="Phone Number">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <textarea placeholder="Tell us more about your inquiry..." name="" id="" cols="30" rows="10"
+                        required></textarea>
+                    <input type="submit" class="btn" value="Send Message">
+                </form>
+
+            </div>
+
+        </section>
+    </main>
+
+    <div class="login-form-container">
+
+        <i class="fas fa-times" id="form-close"></i>
+
+        <div class="form-wrapper-3d">
+            <div class="card-3d">
+                <div class="face front">
+                    <form action="/login" method="POST" id="login-form">
+                        <h3>Welcome Back</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Enter your password" required>
+                        <input type="submit" value="Login Now" class="btn">
+                        <div class="flex-options">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                            <a href="#">Forgot password?</a>
+                        </div>
+                        <p>Don't have an account? <a href="#" id="register-link">Register Now</a></p>
+                    </form>
+                </div>
+                <div class="face back">
+                    <form action="/register" method="POST" id="register-form">
+                        <h3>Join Us</h3>
+                        <input type="email" name="email" class="box" placeholder="Enter your email" required>
+                        <input type="password" name="password" class="box" placeholder="Create a password" required>
+                        <input type="submit" value="Register Now" class="btn">
+                        <p>Already have an account? <a href="#" id="login-link">Login Now</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>Connecting spiritual seekers with the ancient peace and heritage of Indian monasteries. Discover your
+                    inner sanctuary with us.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <div class="links">
+                    <a href="index.html"><i class="fas fa-arrow-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-arrow-right"></i> Heritage</a>
+                    <a href="monasteries.html"><i class="fas fa-arrow-right"></i> Monasteries</a>
+                    <a href="contact.html"><i class="fas fa-arrow-right"></i> Contact</a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +91 98427 73451</p>
+                    <p><i class="fas fa-envelope"></i> xyz@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dharmasala, HP, India</p>
+                </div>
+            </div>
+        </div>
+        <div class="credit"> &copy; 2026 <span>Indian Monasteries Project</span> | all rights reserved </div>
+    </footer>
+
+    <!-- Link JavaScript -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Locations</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="menu-bar" class="fas fa-bars"></div>
+
+        <a href="index.html" class="logo"><span>I</span>ndian <span>M</span>onasteries</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">Heritage</a>
+            <a href="monasteries.html">Monasteries</a>
+            <a href="map.html">Map </a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-user" id="login-btn"></i>
+        </div>
+
+        <form action="" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="search here...">
+            <label for="search-bar" class="fas fa-search"></label>
+        </form>
+    </header>
+
+    <main>
+
+        <section class="page-heading page-spacer">
+            <h1>Monastery Locations</h1>
+        </section>
+
+        <section>
+            <div class="map-container" style="width: 100%; height: 500px; padding: 2rem 0;">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d14522927.834078832!2d71.8491859739454!3d27.31139417937402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1smonasteries%20in%20india!5e0!3m2!1sen!2sin!4v1706650000000!5m2!1sen!2sin"
+                    width="100%" height="100%"
+                    style="border:0; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="login-form-container">
+
+        <i class="fas fa-times" id="form-close"></i>
+
+        <form action="" id="login-form">
+            <h3>login</h3>
+            <input type="email" class="box" placeholder="enter your email">
+            <input type="password" class="box" placeholder="enter your password">
+            <input type="submit" value="login now" class="btn">
+            <input type="checkbox" id="remember">
+            <label for="remember">remember me</label>
+            <p>forget password? <a href="#">click here</a></p>
+            <p>don't have an account? <a href="#" id="register-link">register now</a></p>
+        </form>
+
+        <form action="" id="register-form" class="hidden">
+            <h3>register</h3>
+            <input type="email" class="box" placeholder="enter your email">
+            <input type="password" class="box" placeholder="enter your password">
+            <input type="password" class="box" placeholder="confirm your password">
+            <input type="submit" value="register now" class="btn">
+            <p>already have an account? <a href="#" id="login-link">login now</a></p>
+        </form>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>Connecting spiritual seekers with the ancient peace and heritage of Indian monasteries. Discover your
+                    inner sanctuary with us.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <div class="links">
+                    <a href="index.html"><i class="fas fa-arrow-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-arrow-right"></i> Heritage</a>
+                    <a href="monasteries.html"><i class="fas fa-arrow-right"></i> Monasteries</a>
+                    <a href="contact.html"><i class="fas fa-arrow-right"></i> Contact</a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +91 98427 73451</p>
+                    <p><i class="fas fa-envelope"></i> xyz@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dharmasala, HP, India</p>
+                </div>
+            </div>
+        </div>
+        <div class="credit"> &copy; 2026 <span>Indian Monasteries Project</span> | all rights reserved </div>
+    </footer>
+
+    <!-- Link JavaScript -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
